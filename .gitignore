@@ -4,3 +4,6 @@ sysmon.exe
 *.exe
 *.cfg
 *.zip
+*.evtx
+*.log
+*.xml.bak
